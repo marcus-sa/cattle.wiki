@@ -8,6 +8,10 @@ Now that you have Cattle installed, you can now start using Cattle. Here are som
 
 `cattle feed [package]`
 
+#### Adding a dependency to different categories
+
+`cattle feed [package] --barn=[category]`
+
 #### Upgrading a dependency
 
 `cattle breed [package]@[version]`
