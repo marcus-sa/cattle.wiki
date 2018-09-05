@@ -4,6 +4,10 @@ Now that you have Cattle installed, you can now start using Cattle. Here are som
 
 `cattle feed [package]`
 
-#### Updating a dependency
+#### Upgrading a dependency
 
-`cattle breed [package]`
+`cattle breed [package]@[version]`
+
+#### Removing a dependency
+
+`cattle butcher [package]`
