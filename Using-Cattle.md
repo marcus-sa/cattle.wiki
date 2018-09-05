@@ -23,3 +23,7 @@ Now that you have Cattle installed, you can now start using Cattle. Here are som
 #### Removing a dependency
 
 `cattle butcher [package]`
+
+#### Audit installed dependencies
+
+`cattle tend`
