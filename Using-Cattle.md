@@ -4,6 +4,10 @@ Now that you have Cattle installed, you can now start using Cattle. Here are som
 
 `cattle feed`
 
+#### Installing the dependencies of a category
+
+`cattle feed --barn=[category]`
+
 #### Adding a dependency
 
 `cattle feed [package]`
