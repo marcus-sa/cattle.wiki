@@ -1,5 +1,9 @@
 Now that you have Cattle installed, you can now start using Cattle. Here are some of the most common commands you'll need.
 
+#### Initializing Cattle
+
+`cattle ranch`
+
 #### Installing all the dependencies of the project
 
 `cattle feed`
