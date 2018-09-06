@@ -2,8 +2,8 @@ Once you have completed building your project, you can package it and distribute
 
 #### Publishing a package
 
-`cattle crop`
+`cattle harvest`
 
 #### Publishing a package from tarball
 
-`cattle crop [tarball]`
+`cattle harvest [tarball]`
